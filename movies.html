@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Movies</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="image.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--Navigation-->
+    <nav class="navbar">
+      <div class="navbar-brand">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/1024px-Netflix_2015_logo.svg.png"
+          alt="Netflix logo"
+          class="logo"
+        />
+      </div>
+      <div class="navbar-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="tvshow.html" class="nav-link">TV Shows</a>
+        <a href="movies.html" class="nav-link">Movies</a>
+        <a href="new.html" class="nav-link">New & Popular</a>
+        <a href="list.html" class="nav-link">My List</a>
+      </div>
+      <div class="navbar-right">
+        <i class="fas fa-search"></i>
+        <i class="fas fa-bell"></i>
+        <a href="profile-details.html"
+          ><img
+            src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png"
+            alt="profile image"
+            class="profile-icon"
+        /></a>
+      </div>
+    </nav>
+
+    <!--hero section-->
+    <header class="hero1">
+      <div class="hero-content">
+        <h1 class="hero-title">Forensic</h1>
+        <p class="hero-description">
+          When a psychotic murderer sets out on a killing spree, Samuel, a
+          medico-legal advisor, uses his forensic skills to unravel the truth
+          behind the heinous deeds.
+        </p>
+        <div class="hero-button">
+          <button class="btn btn-play"><i class="fa fa-play"></i>Play</button>
+          <button class="btn btn-info">
+            <i class="fa fa-info-circle"></i>More Info
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!--Movie Row-->
+    <!-- Movie row -->
+    <div class="container">
+      <section class="content-section">
+        <h2 class="section-title">Only On Netflix</h2>
+
+        <div class="content-row">
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa3gM2ov-o9mh-xIDb7jmomhy5mi5U5dXmHLoboMF6vIReQCgiLIxr3oQjPasbiQyoEoU&usqp=CAU"
+              alt="Kaapa"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Kaapa</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">Movie</div>
+                  <div class="info-badge">Malayalam</div>
+                  <div class="info-badge">2022</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://images.hindustantimes.com/img/2022/04/22/1600x900/jersey_movie_review_1650599195424_1650599195595.jpg"
+              alt="Jersey"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Jersey</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">Hindi</div>
+                  <div class="info-badge">Sport/Drama</div>
+                  <div class="info-badge">2022</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://resizing.flixster.com/nYrrKBlGQPKqp4lUDbzLXbPE8Js=/375x210/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14300927_i_h10_aa.jpg"
+              alt="Veronica"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Veronica</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">2017</div>
+                  <div class="info-badge">Spain</div>
+                  <div class="info-badge">Horror</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://occ-0-8407-92.1.nflxso.net/dnm/api/v6/Z-WHgqd_TeJxSuha8aZ5WpyLcX8/AAAABdHit7hRRoYfUGUeqZJuLkPILLB92gLcZYS90tf4G5T7z5RD0xrQIwwiy9rDdCZB1SKg4_5LDDYNGk_drlAAbAyquoQa_Ch9aNcY.jpg?r=9bb"
+              alt="Ballerina"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Ballerina</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">2023</div>
+                  <div class="info-badge">South Korean</div>
+                  <div class="info-badge">Action</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://images.moneycontrol.com/static-mcnews/2025/04/20250428114627_Suriya-starrer-film-Retro-will-soon-release-in-the-theatres.png?impolicy=website&width=770&height=431"
+              alt="Retro"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Retro</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">Tamil</div>
+                  <div class="info-badge">2025</div>
+                  <div class="info-badge">Action</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://occ-0-8407-92.1.nflxso.net/dnm/api/v6/Z-WHgqd_TeJxSuha8aZ5WpyLcX8/AAAABf5pp6tQd6D3ws_UbCAP16UZEHgVp6c8K-CwguHipnP7CADKPqn9vfAsicDewLY2tZUGQeNUWZkAtJ71z66AxaJa_-RAs6qsJoMI.jpg?r=665"
+              alt="Buddy"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Buddy</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">Comedy</div>
+                  <div class="info-badge">2024</div>
+                  <div class="info-badge">Action</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Indian Movie row -->
+    <div class="container">
+      <section class="content-section">
+        <h2 class="section-title">Indian Movies</h2>
+
+        <div class="content-row">
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt7ABafsSBxt_seURT1ChWAIvMuhv8Axlx0A&s"
+              alt="Hey! Sinamika "
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Hey! Sinamika</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">Hindi</div>
+                  <div class="info-badge">Comedy</div>
+                  <div class="info-badge">Family</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://occ-0-8407-90.1.nflxso.net/dnm/api/v6/Z-WHgqd_TeJxSuha8aZ5WpyLcX8/AAAABXD6Vxgd_o2x1gbkkAvpuVLjGk5dI5y-sIrfPWSsVllAiAH0TFoVHZ7xBpW01MfiLMLlL8w8UGUIJACibsSn7so94njOnphE-4R-.jpg?r=3aa"
+              alt="Kumari"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Kumari</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">2022</div>
+                  <div class="info-badge">Horror</div>
+                  <div class="info-badge">Malayalam</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://filmfare.wwmindia.com/content/2022/dec/cirkus21671772644.jpg"
+              alt="Circus"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Circus</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">Hindi</div>
+                  <div class="info-badge">Comedy</div>
+                  <div class="info-badge">Drama</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_k5gO8dHb_LAjL6DCQAZl3U5TpwkQAo0wCw&s"
+              alt="Night Driver"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Night Driver</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">2022</div>
+                  <div class="info-badge">Thriller</div>
+                  <div class="info-badge">Drama</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://assets-in.bmscdn.com/discovery-catalog/events/et00328792-rmshfevxxn-landscape.jpg"
+              alt="Dear Friend"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Dear Friend</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">2022</div>
+                  <div class="info-badge">Comedy</div>
+                  <div class="info-badge">Drama</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-card">
+            <img
+              src="https://topebuzz.com/wp-content/uploads/2024/05/fighter-topebuzz.jpg"
+              alt="Fighter"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Fighter</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">2045</div>
+                  <div class="info-badge">Action</div>
+                  <div class="info-badge">Hindi</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Action Movie row -->
+    <div class="container">
+      <section class="content-section">
+        <h2 class="section-title">Action Movies</h2>
+
+        <div class="content-row">
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://www.hollywoodreporter.com/wp-content/uploads/2024/12/Carry-On_u_00_23_05_09r.jpg?crop=232px%2C0px%2C3856px%2C2160px&resize=2000%2C1126"
+              alt="Carry-On"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Carry-On</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">2024</div>
+                  <div class="info-badge">Action</div>
+                  <div class="info-badge">Thriller</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://www.pluggedin.com/wp-content/uploads/2020/04/Extraction-WP.jpg"
+              alt="Extraction"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Extraction</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">2020</div>
+                  <div class="info-badge">Action</div>
+                  <div class="info-badge">HD</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://www.theroxytheater.org/wp-content/uploads/2022/05/rrr20again.jpg"
+              alt="RRR"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">RRR</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">2022</div>
+                  <div class="info-badge">Action</div>
+                  <div class="info-badge">Hindi</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://occ-0-8407-90.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTDRcz7iIBxjsxzamfjXnYIDqzpm2awP1f9SIFK5m9J5GdQEPdVPfqi5GlDu1MNh2n5Sg7RUk_aKsMpNjS517akuj24uVX49zkyp.jpg?r=ca7"
+              alt="Maharaja"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Maharaja</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">2024</div>
+                  <div class="info-badge">Action/Thriller</div>
+                  <div class="info-badge">HD</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://variety.com/wp-content/uploads/2014/05/summer-movies-lucy.jpg"
+              alt="Lucy"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Lucy</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">2014</div>
+                  <div class="info-badge">Action</div>
+                  <div class="info-badge">Sci-Fi</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://miro.medium.com/v2/resize:fit:1400/1*wuRl3n86LSgncufnMXixrQ.jpeg"
+              alt="Havoc"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Havoc</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">2025</div>
+                  <div class="info-badge">Action</div>
+                  <div class="info-badge">Thriller</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- New Movie row -->
+    <div class="container">
+      <section class="content-section">
+        <h2 class="section-title">New on Netflix</h2>
+
+        <div class="content-row">
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://www.sacnilk.com/image/bunnyimagenews.php?newsid=1000021648"
+              alt="Azaad"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Azaad</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">2025</div>
+                  <div class="info-badge">Hindi</div>
+                  <div class="info-badge">Drama</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://images.moneycontrol.com/static-mcnews/2025/03/20250311102234_Vicky-Kaushal-starrer-Chhaava-to-soon-hit-streaming-platform.png?impolicy=website&width=770&height=431"
+              alt="Chhaava"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Chhaava</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">2025</div>
+                  <div class="info-badge">Hindi</div>
+                  <div class="info-badge">Historical</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://images.ottplay.com/images/perusu-1741957729.jpg?impolicy=ottplay-202410&width=1200&height=675"
+              alt="Perusu"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Perusu</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">Tamil</div>
+                  <div class="info-badge">Drama</div>
+                  <div class="info-badge">HD</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://i0.wp.com/boxofficeworldwide.com/wp-content/uploads/2025/02/MixCollage-07-Feb-2025-12-05-PM-9198.jpg?fit=1200%2C675&ssl=1"
+              alt="The Diplomat"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">The Diplomat</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">Hindi</div>
+                  <div class="info-badge">Thriller</div>
+                  <div class="info-badge">Drama</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://static.toiimg.com/thumb/msid-121376727,width-1280,height-720,resizemode-4/121376727.jpg"
+              alt="HIT: The Third Case"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">HIT: The Third Case</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">Telugu</div>
+                  <div class="info-badge">Action</div>
+                  <div class="info-badge">HD</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="content-card">
+            <img
+              src="https://assets-in.bmscdn.com/discovery-catalog/events/et00432575-tsmdhjqzcs-landscape.jpg"
+              alt="Court"
+            />
+            <div class="netflix-badge">N</div>
+
+            <div class="card-overlay">
+              <div class="overlay-top">
+                <div class="netflix-badge">N</div>
+              </div>
+              <div class="overlay-bottom">
+                <div class="overlay-title">Court</div>
+                <div class="overlay-controls">
+                  <div class="control-btn play-btn"></div>
+                  <div class="control-btn check-btn"></div>
+                  <div class="control-btn thumbs-btn"></div>
+                  <div class="control-btn more-btn"></div>
+                </div>
+                <div class="overlay-info">
+                  <div class="info-badge">Telugu</div>
+                  <div class="info-badge">Drama</div>
+                  <div class="info-badge">HD</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!--Footer section-->
+    <footer class="service">
+      <div class="social-media">
+        <div class="facebook-logo"><i class="fa-brands fa-facebook"></i></div>
+        <div class="instagram-logo">
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+        <div class="twitter-logo"><i class="fa-brands fa-twitter"></i></div>
+        <div class="youtube-logo"><i class="fa-brands fa-youtube"></i></div>
+      </div>
+      <div class="service-division">
+        <aside class="footer-column">
+          <a href="#">Audio Description</a>
+          <a href="#">Invester Relations</a>
+          <a href="#">Legal Notices</a>
+        </aside>
+        <aside class="footer-column">
+          <a href="#">Help Center</a>
+          <a href="#">Jobs</a>
+          <a href="#">Coookie Preferences</a>
+        </aside>
+        <aside class="footer-column">
+          <a href="#">Gift Cards</a>
+          <a href="#">Term of Use</a>
+          <a href="#">Corporate information</a>
+        </aside>
+        <aside class="footer-column">
+          <a href="#">Media Center</a>
+          <a href="#">Privacy</a>
+          <a href="#">Contact Us</a>
+        </aside>
+      </div>
+      <div class="service-bottom">
+        <button class="service-code-button">Service Code</button>
+        <p class="copyright">© 1997-2024 Netflix, Inc.</p>
+      </div>
+    </footer>
+  </body>
+</html>

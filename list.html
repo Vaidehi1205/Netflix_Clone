@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>My List</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="image.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <style>
+      body {
+        background-color: #141414;
+        color: #fff;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+      }
+
+      h1 {
+        text-align: center;
+        color: #e50914;
+      }
+
+      .watchlist-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 20px;
+        margin-top: 120px;
+      }
+
+      .movie-card {
+        background-color: #222;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+        transition: transform 0.3s ease;
+      }
+
+      .movie-card:hover {
+        transform: scale(1.05);
+      }
+
+      .movie-card img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .movie-title {
+        padding: 10px;
+        font-size: 1rem;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <!--Navigation-->
+    <nav class="navbar">
+      <div class="navbar-brand">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/1024px-Netflix_2015_logo.svg.png"
+          alt="Netflix logo"
+          class="logo"
+        />
+      </div>
+      <div class="navbar-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="tvshow.html" class="nav-link">TV Shows</a>
+        <a href="movies.html" class="nav-link">Movies</a>
+        <a href="new.html" class="nav-link">New & Popular</a>
+        <a href="list.html" class="nav-link">My List</a>
+      </div>
+      <div class="navbar-right">
+        <i class="fas fa-search"></i>
+        <i class="fas fa-bell"></i>
+        <a href="profile-details.html"
+          ><img
+            src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png"
+            alt="profile image"
+            class="profile-icon"
+        /></a>
+      </div>
+    </nav>
+
+    <h1>My Netflix Watchlist</h1>
+
+    <div class="watchlist-container">
+      <div class="movie-card">
+        <img
+          src="https://image.tmdb.org/t/p/w500/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg"
+          alt="Wonder Woman 1984"
+        />
+        <div class="movie-title">Wonder Woman 1984</div>
+      </div>
+      <div class="movie-card">
+        <img
+          src="https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgKnONONX.jpg"
+          alt="Soul"
+        />
+        <div class="movie-title">Soul</div>
+      </div>
+      <div class="movie-card">
+        <img
+          src="https://m.media-amazon.com/images/M/MV5BYjI0NDQzYmEtNzMwZC00ODA3LTgzZDYtZTk5ODZjY2Y2OTkzXkEyXkFqcGc@._V1_.jpg"
+          alt="Tenet"
+        />
+        <div class="movie-title">Tenet</div>
+      </div>
+      <div class="movie-card">
+        <img
+          src="https://m.media-amazon.com/images/I/41gP+S8QQXL._UF1000,1000_QL80_.jpg"
+          alt="Demon Slayer"
+        />
+        <div class="movie-title">Demon Slayer</div>
+      </div>
+    </div>
+    </div>
+  </body>
+</html>
