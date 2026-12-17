@@ -1,6 +1,4 @@
-<<<<<<< HEAD
 node_modules
-=======
 node_modules
 dist
 .env
@@ -11,4 +9,3 @@ dist
 .firebase
 coverage
 MIGRATION.md
->>>>>>> a5e76f0 (feat: add profile details page styles, user types, utility functions, and Vite configuration)

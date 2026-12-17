@@ -1,7 +1,5 @@
-<<<<<<< HEAD
 # Netflix_Clone
 Created with CodeSandbox
-=======
 # Netflix Clone — Production React App
 
 A modern, production-ready Netflix clone built with **React 19**, **Vite**, **TypeScript**, **Firebase**, and the **TMDB API**. This project migrates the original static HTML/CSS clone into a scalable single-page application while preserving the Netflix visual identity, layout, and responsiveness.
@@ -156,4 +154,3 @@ Original static HTML/CSS/JS files are preserved in the `legacy/` folder for refe
 ## License
 
 MIT — This is an educational clone, not affiliated with Netflix.
->>>>>>> a5e76f0 (feat: add profile details page styles, user types, utility functions, and Vite configuration)
