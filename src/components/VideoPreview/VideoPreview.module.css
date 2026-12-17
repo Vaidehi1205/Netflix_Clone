@@ -1,0 +1,21 @@
+.preview {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: 6px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.preview iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  object-fit: cover;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preview {
+    display: none;
+  }
+}

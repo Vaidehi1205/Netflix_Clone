@@ -1,0 +1,43 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function isValidProfile() {
+      return request.resource.data.keys().hasAll(['name', 'avatar', 'isKids', 'createdAt'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() <= 50
+        && request.resource.data.avatar is string
+        && request.resource.data.isKids is bool;
+    }
+
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+
+      match /preferences/{docId} {
+        allow read, write: if isOwner(userId);
+      }
+
+      match /profiles/{profileId} {
+        allow read: if isOwner(userId);
+        allow create, update: if isOwner(userId) && isValidProfile();
+        allow delete: if isOwner(userId);
+
+        match /watchlist/{itemId} {
+          allow read, write: if isOwner(userId);
+        }
+
+        match /history/{itemId} {
+          allow read, write: if isOwner(userId);
+        }
+      }
+    }
+  }
+}

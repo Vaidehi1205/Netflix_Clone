@@ -1,0 +1,76 @@
+.overlay {
+  align-items: flex-start;
+}
+
+.searchBox {
+  position: relative;
+}
+
+.suggestions {
+  margin-top: 12px;
+  background: rgba(20, 20, 20, 0.95);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.history button,
+.result {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 16px;
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  text-align: left;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.history button:hover,
+.result:hover,
+.active {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-primary);
+}
+
+.result img {
+  width: 40px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.result span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.result small {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.sectionLabel {
+  padding: 12px 16px 4px;
+  font-size: 12px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.empty {
+  padding: 32px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.empty i {
+  font-size: 32px;
+  margin-bottom: 12px;
+  display: block;
+}

@@ -1,0 +1,158 @@
+.page {
+  min-height: 100vh;
+  background: url('https://assets.nflxext.com/ffe/siteui/vlv3/641dc7bf-ee27-4e1c-ac31-7f1d1e013e26/IN-en-20260105-popsignuptwoweeks-perspective_alpha_website_small.jpg')
+    center/cover no-repeat;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.header {
+  position: relative;
+  z-index: 1;
+  padding: 20px 4%;
+}
+
+.logo {
+  height: 36px;
+}
+
+.formContainer {
+  position: relative;
+  z-index: 1;
+  max-width: 450px;
+  margin: 60px auto;
+  padding: 60px 68px 40px;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 4px;
+}
+
+.formContainer h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.formContainer form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.formContainer input {
+  padding: 16px 20px;
+  background: #333;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-size: 16px;
+}
+
+.formContainer input:focus {
+  outline: 2px solid var(--netflix-red);
+  outline-offset: 2px;
+}
+
+.primaryBtn {
+  padding: 16px;
+  background: var(--netflix-red);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+.primaryBtn:hover:not(:disabled) {
+  background: #f40612;
+}
+
+.primaryBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.googleBtn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 16px;
+  background: white;
+  color: #333;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.googleBtn:hover {
+  background: #f0f0f0;
+}
+
+.links {
+  margin-top: 16px;
+  color: #737373;
+  font-size: 16px;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+.linkBtn {
+  background: none;
+  border: none;
+  color: #737373;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.linkBtn:hover {
+  text-decoration: underline;
+}
+
+.error {
+  background: #e87c03;
+  padding: 10px 16px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.success {
+  background: rgba(84, 185, 197, 0.2);
+  border: 1px solid #54b9c5;
+  padding: 10px 16px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #54b9c5;
+}
+
+@media (max-width: 768px) {
+  .formContainer {
+    margin: 0;
+    max-width: 100%;
+    min-height: calc(100vh - 76px);
+    padding: 40px 24px;
+  }
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="description" content="My Netflix Watchlist - Save your favorite titles" />
+    <title>My List | Netflix Clone</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--Navigation-->
+    <nav class="navbar">
+      <div class="navbar-brand">
+        <a href="index.html">
+          <img
+            src="https://imgs.search.brave.com/yhP9iiBh7XrH6mZGvSJOcHUJMPgthZV3ecYV2ZbKGuI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2VhLzE2/L2ZkL2VhMTZmZGJj/ODE4NjViOWFhNjM3/MjI4YWIxMzU3OTJi/LmpwZw"
+            alt="Netflix logo"
+            class="logo"
+          />
+        </a>
+      </div>
+      <div class="navbar-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="tvshow.html" class="nav-link">TV Shows</a>
+        <a href="movies.html" class="nav-link">Movies</a>
+        <a href="new.html" class="nav-link">New &amp; Popular</a>
+        <a href="list.html" class="nav-link">My List</a>
+      </div>
+      <div class="navbar-right">
+        <i class="fas fa-search" title="Search" id="search-toggle"></i>
+        <i class="fas fa-bell" title="Notifications"></i>
+        <a href="profile-details.html">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png"
+            alt="profile image"
+            class="profile-icon"
+          />
+        </a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="tvshow.html" class="nav-link">TV Shows</a>
+      <a href="movies.html" class="nav-link">Movies</a>
+      <a href="new.html" class="nav-link">New &amp; Popular</a>
+      <a href="list.html" class="nav-link">My List</a>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay" role="dialog" aria-label="Search">
+      <div class="search-box">
+        <input type="text" placeholder="Search titles, people, genres..." id="search-input" autocomplete="off" />
+        <button class="search-close" aria-label="Close search">&times;</button>
+      </div>
+    </div>
+
+    <!-- My List Content -->
+    <main>
+      <h1 class="watchlist-title">My <span>List</span></h1>
+      <!-- Watchlist rendered by script.js from localStorage -->
+      <div class="watchlist-container" id="watchlist-container">
+        <!-- Items loaded dynamically -->
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

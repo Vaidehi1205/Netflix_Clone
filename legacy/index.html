@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="description" content="Netflix Clone - Stream movies, TV shows and more" />
+    <title>Home | Netflix Clone</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="image.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--Navigation-->
+    <nav class="navbar">
+      <div class="navbar-brand">
+        <a href="index.html">
+          <img
+            src="https://imgs.search.brave.com/yhP9iiBh7XrH6mZGvSJOcHUJMPgthZV3ecYV2ZbKGuI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2VhLzE2/L2ZkL2VhMTZmZGJj/ODE4NjViOWFhNjM3/MjI4YWIxMzU3OTJi/LmpwZw"
+            alt="Netflix logo"
+            class="logo"
+          />
+        </a>
+      </div>
+      <div class="navbar-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="tvshow.html" class="nav-link">TV Shows</a>
+        <a href="movies.html" class="nav-link">Movies</a>
+        <a href="new.html" class="nav-link">New &amp; Popular</a>
+        <a href="list.html" class="nav-link">My List</a>
+      </div>
+      <div class="navbar-right">
+        <i class="fas fa-search" title="Search" id="search-toggle"></i>
+        <i class="fas fa-bell" title="Notifications"></i>
+        <a href="profile-details.html">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png"
+            alt="profile image"
+            class="profile-icon"
+          />
+        </a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="tvshow.html" class="nav-link">TV Shows</a>
+      <a href="movies.html" class="nav-link">Movies</a>
+      <a href="new.html" class="nav-link">New &amp; Popular</a>
+      <a href="list.html" class="nav-link">My List</a>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay" role="dialog" aria-label="Search">
+      <div class="search-box">
+        <input type="text" placeholder="Search titles, people, genres..." id="search-input" autocomplete="off" />
+        <button class="search-close" aria-label="Close search">&times;</button>
+      </div>
+    </div>
+
+    <!--hero section-->
+    <header class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">Wednesday</h1>
+        <p class="hero-description">
+          Follows Wednesday Addams' years as a student, when she attempts to
+          master her emerging psychic ability, thwart a killing spree, and solve
+          the mystery that embroiled her parents.
+        </p>
+        <div class="hero-button">
+          <button class="btn btn-play"><i class="fa fa-play"></i>Play</button>
+          <button class="btn btn-info">
+            <i class="fa fa-info-circle"></i>More Info
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Movie row -->
+    <div class="container">
+      <section class="content-section">
+        <div class="section-header">
+          <h2 class="section-title">Only On Netflix <span class="see-all">Explore All &rsaquo;</span></h2>
+        </div>
+        <div class="row-wrapper">
+        <button class="scroll-btn left" aria-label="Scroll left"><i class="fas fa-chevron-left"></i></button>
+        <div class="content-row">
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="data:image/jpeg;base64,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"
+                alt="Stranger Things"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Stranger Things</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">TV-MA</div>
+                    <div class="info-badge">Limited Series</div>
+                    <div class="info-badge">HD</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://occ-0-8407-90.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWMEqIW8X8LCEhl7Xl-UQEpTRgycnS77DcR-fRZ4Qce2Azou2mhqzw7dYE6-AWp2dqWNPTvWZo8-O70F6KE0Gu6pQU3r2PPuUVp9.jpg?r=dd4"
+                alt="When Life Gives You Tangerines"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">When Life Gives You Tangerines</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">TV-MA</div>
+                    <div class="info-badge">Limited Series</div>
+                    <div class="info-badge">HD</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/676ce6d372b783001d0921e0.jpg"
+                alt="Squid Games"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Squid Game</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">TV-MA</div>
+                    <div class="info-badge">Limited Series</div>
+                    <div class="info-badge">HD</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://resizing.flixster.com/Umubfp25u4Neqq2gSgyHUgEjfBY=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18829068_b_h9_aa.jpg"
+                alt="Alice in Borderland"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Alice in Borderland</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">TV-MA</div>
+                    <div class="info-badge">Limited Series</div>
+                    <div class="info-badge">HD</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://metapress.com/wp-content/uploads/2023/08/all-of-us-are-dead-2.webp"
+                alt="All of us are Dead"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">All of us are Dead</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">TV-MA</div>
+                    <div class="info-badge">Limited Series</div>
+                    <div class="info-badge">HD</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://upperstall.com/wp-content/uploads/2024/09/Sector-36.jpg"
+                alt="Sector 36"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Sector 36</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">Thriller</div>
+                    <div class="info-badge">2024</div>
+                    <div class="info-badge">Hindi</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+        </div>
+        <button class="scroll-btn right" aria-label="Scroll right"><i class="fas fa-chevron-right"></i></button>
+        </div><!-- /.row-wrapper -->
+      </section>
+    </div>
+
+    <!-- Movie row -->
+    <div class="container">
+      <section class="content-section">
+        <div class="section-header">
+          <h2 class="section-title">Movies <span class="see-all">Explore All &rsaquo;</span></h2>
+        </div>
+        <div class="row-wrapper">
+        <button class="scroll-btn left" aria-label="Scroll left"><i class="fas fa-chevron-left"></i></button>
+        <div class="content-row">
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt7ABafsSBxt_seURT1ChWAIvMuhv8Axlx0A&s"
+                alt="Hey! Sinamika "
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Hey! Sinamika</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">Hindi</div>
+                    <div class="info-badge">Comedy</div>
+                    <div class="info-badge">Family</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://occ-0-8407-90.1.nflxso.net/dnm/api/v6/Z-WHgqd_TeJxSuha8aZ5WpyLcX8/AAAABXD6Vxgd_o2x1gbkkAvpuVLjGk5dI5y-sIrfPWSsVllAiAH0TFoVHZ7xBpW01MfiLMLlL8w8UGUIJACibsSn7so94njOnphE-4R-.jpg?r=3aa"
+                alt="Kumari"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Kumari</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">2022</div>
+                    <div class="info-badge">Horror</div>
+                    <div class="info-badge">Malayalam</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://filmfare.wwmindia.com/content/2022/dec/cirkus21671772644.jpg"
+                alt="Circus"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Circus</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">Hindi</div>
+                    <div class="info-badge">Comedy</div>
+                    <div class="info-badge">Drama</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_k5gO8dHb_LAjL6DCQAZl3U5TpwkQAo0wCw&s"
+                alt="Night Driver"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Night Driver</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">2022</div>
+                    <div class="info-badge">Thriller</div>
+                    <div class="info-badge">Drama</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://assets-in.bmscdn.com/discovery-catalog/events/et00328792-rmshfevxxn-landscape.jpg"
+                alt="Dear Friend"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Dear Friend</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">2022</div>
+                    <div class="info-badge">Comedy</div>
+                    <div class="info-badge">Drama</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://occ-0-8407-90.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS3Rq3hC7OblfXBeMyjC57BwNjDiZ5XNBhKFpzQJ_-op3WuEUI94vKYSjsHYM-7fI7zQoQyM6qQwBxO_J3OgKh1wx8qqOMhZkqWI.jpg?r=9f8"
+                alt="Thar"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Thar</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">2022</div>
+                    <div class="info-badge">Thriller</div>
+                    <div class="info-badge">Hindi</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+        </div>
+        <button class="scroll-btn right" aria-label="Scroll right"><i class="fas fa-chevron-right"></i></button>
+        </div><!-- /.row-wrapper -->
+      </section>
+    </div>
+
+    <!-- TV Shows row -->
+    <div class="container">
+      <section class="content-section">
+        <div class="section-header">
+          <h2 class="section-title">TV Shows <span class="see-all">Explore All &rsaquo;</span></h2>
+        </div>
+        <div class="row-wrapper">
+        <button class="scroll-btn left" aria-label="Scroll left"><i class="fas fa-chevron-left"></i></button>
+        <div class="content-row">
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://resizing.flixster.com/npo3txVkyjh8IPMP9uXobfV-MHI=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18305044_b_h8_aa.jpg"
+                alt="Betaal"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Betaal</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">2020</div>
+                    <div class="info-badge">Horror</div>
+                    <div class="info-badge">Season 1</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://resizing.flixster.com/X4FM_ASQabBGTS9Vlth1r1g4Gpo=/fit-in/352x330/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29596685_b_h9_aa.jpg"
+                alt="When Life Gives You Tangerines"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">When Life Gives You Tangerines</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">TV-MA</div>
+                    <div class="info-badge">Limited Series</div>
+                    <div class="info-badge">HD</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://resizing.flixster.com/ubbbxwFNcfyJ3jDQ8MQGDGljW_c=/375x210/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21651967_i_h10_ac.jpg"
+                alt="Tomorrow"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Tomorrow</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">TV-MA</div>
+                    <div class="info-badge">Thriller</div>
+                    <div class="info-badge">Season 1</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://occ-0-8407-92.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdVhwOO7dBU0MGq2mhryjCpAKJXyRe6t4ZUNrNkOF8ooRCcCAK-zOEkws0KqnSkEJwHYgfPVogifjT28GeO_dyya-oJRUYin2plT.jpg?r=d04"
+                alt="All of us are Dead"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">All of us are Dead</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">TV-MA</div>
+                    <div class="info-badge">Limited Series</div>
+                    <div class="info-badge">HD</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://resizing.flixster.com/FOFNdQWaTBPW0-wyb2dsaygZX58=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p20410134_b_h9_aa.jpg"
+                alt="Lucifer"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Lucifer</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">TV-MA</div>
+                    <div class="info-badge">Limited Series</div>
+                    <div class="info-badge">HD</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeWUJPcgDpDya31xGIneILsi-UP3upggKMDQ&s"
+                alt="Typewriter"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Typewriter</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">TV-MA</div>
+                    <div class="info-badge">Limited Series</div>
+                    <div class="info-badge">HD</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+        </div>
+        <button class="scroll-btn right" aria-label="Scroll right"><i class="fas fa-chevron-right"></i></button>
+        </div><!-- /.row-wrapper -->
+      </section>
+    </div>
+
+    <!-- New on netflix row -->
+    <div class="container">
+      <section class="content-section">
+        <div class="section-header">
+          <h2 class="section-title">New on Netflix <span class="see-all">Explore All &rsaquo;</span></h2>
+        </div>
+        <div class="row-wrapper">
+        <button class="scroll-btn left" aria-label="Scroll left"><i class="fas fa-chevron-left"></i></button>
+        <div class="content-row">
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://www.sacnilk.com/image/bunnyimagenews.php?newsid=1000021648"
+                alt="Azaad"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Azaad</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">2025</div>
+                    <div class="info-badge">Hindi</div>
+                    <div class="info-badge">Drama</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://images.moneycontrol.com/static-mcnews/2025/03/20250311102234_Vicky-Kaushal-starrer-Chhaava-to-soon-hit-streaming-platform.png?impolicy=website&width=770&height=431"
+                alt="Chhaava"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Chhaava</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">2025</div>
+                    <div class="info-badge">Hindi</div>
+                    <div class="info-badge">Historical</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://1.vikiplatform.com/c/41151c/612d48f6a5.jpg?x=b"
+                alt="Oh My Ghost Client"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Oh My Ghost Client</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">TV-MA</div>
+                    <div class="info-badge">Limited Series</div>
+                    <div class="info-badge">HD</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://occ-0-8407-90.1.nflxso.net/dnm/api/v6/Z-WHgqd_TeJxSuha8aZ5WpyLcX8/AAAABces1tpAOWGb4Bs3wfMGunBT2DHVa6rvBV6_MezRjdni1COIgQvlf0tiOV0uHnciV07h2azbValvaxDB4PudatgWrAcFWHJf4ym1.jpg?r=47e"
+                alt="Karma"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Karma</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">TV-MA</div>
+                    <div class="info-badge">Limited Series</div>
+                    <div class="info-badge">HD</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://dnm.nflximg.net/api/v6/BvVbc2Wxr2w6QuoANoSpJKEIWjQ/AAAAQfwMQndHCj6qUPTOCObKM2uyH7EPxsDa20UdZNDg2xGSRywV1ecnCLhI_CFlBmcfDIKy9Myb50zpmw1pJtUpTGJ-CJT0Ac0VHg2_rCnA1aIbUlKO8_HMJMbQjzEVjyZrLkWQlUJk1X1MR09h6LS2yx7xEQE.jpg?r=a11"
+                alt="Resident Playbook"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Resident Playbook</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">TV-MA</div>
+                    <div class="info-badge">Limited Series</div>
+                    <div class="info-badge">HD</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+
+          <!-- Cards -->
+          <div class="content-card">
+            <div class="card-inner">
+              <img
+                src="https://media.assettype.com/thequint/2025-02-28/ig73h2ao/481704148183977562851100941976472637130430324n.jpeg?auto=format,compress&fmt=webp&format=webp&w=1200&h=900&dpr=1.0"
+                alt="Dabba Cartel"
+              />
+              <div class="netflix-badge">N</div>
+
+              <div class="card-overlay">
+                <div class="overlay-top">
+                  <div class="netflix-badge">N</div>
+                </div>
+                <div class="overlay-bottom">
+                  <div class="overlay-title">Dabba Cartel</div>
+                  <div class="overlay-controls">
+                    <div class="control-btn play-btn"></div>
+                    <div class="control-btn check-btn"></div>
+                    <div class="control-btn thumbs-btn"></div>
+                    <div class="control-btn more-btn"></div>
+                    <div class="control-btn add-btn" title="Add to My List"></div>
+                  </div>
+                  <div class="overlay-info">
+                    <div class="info-badge">TV-MA</div>
+                    <div class="info-badge">Limited Series</div>
+                    <div class="info-badge">HD</div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.card-inner -->
+          <div class="content-card">
+        </div>
+        <button class="scroll-btn right" aria-label="Scroll right"><i class="fas fa-chevron-right"></i></button>
+        </div><!-- /.row-wrapper -->
+      </section>
+    </div>
+
+    <!--Footer section-->
+    <footer class="service">
+      <div class="social-media">
+        <div class="facebook-logo"><i class="fa-brands fa-facebook"></i></div>
+        <div class="instagram-logo">
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+        <div class="twitter-logo"><i class="fa-brands fa-twitter"></i></div>
+        <div class="youtube-logo"><i class="fa-brands fa-youtube"></i></div>
+      </div>
+      <div class="service-division">
+        <aside class="footer-column">
+          <a href="#">Audio Description</a>
+          <a href="#">Invester Relations</a>
+          <a href="#">Legal Notices</a>
+        </aside>
+        <aside class="footer-column">
+          <a href="#">Help Center</a>
+          <a href="#">Jobs</a>
+          <a href="#">Coookie Preferences</a>
+        </aside>
+        <aside class="footer-column">
+          <a href="#">Gift Cards</a>
+          <a href="#">Term of Use</a>
+          <a href="#">Corporate information</a>
+        </aside>
+        <aside class="footer-column">
+          <a href="#">Media Center</a>
+          <a href="#">Privacy</a>
+          <a href="#">Contact Us</a>
+        </aside>
+      </div>
+      <div class="service-bottom">
+        <button class="service-code-button">Service Code</button>
+        <p class="copyright">© 1997-2024 Netflix, Inc.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

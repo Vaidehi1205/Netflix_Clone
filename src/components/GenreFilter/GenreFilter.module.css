@@ -1,0 +1,44 @@
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 16px 4%;
+  margin-top: 80px;
+}
+
+.chip {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-secondary);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.chip:hover,
+.chip:focus-visible {
+  border-color: var(--text-primary);
+  color: var(--text-primary);
+  outline: none;
+}
+
+.active {
+  background: var(--netflix-red);
+  border-color: var(--netflix-red);
+  color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+  .filter {
+    margin-top: 70px;
+    padding: 12px 2.5%;
+    gap: 6px;
+  }
+
+  .chip {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}

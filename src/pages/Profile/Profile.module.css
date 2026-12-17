@@ -1,0 +1,27 @@
+.page {
+  min-height: 100vh;
+}
+
+.signOut {
+  margin-top: 24px;
+  padding: 12px 24px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--text-secondary);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.signOut:hover,
+.signOut:focus-visible {
+  border-color: var(--text-primary);
+  color: var(--text-primary);
+  outline: none;
+}
+
+.setting-header .btn-change {
+  text-decoration: none;
+  display: inline-block;
+}

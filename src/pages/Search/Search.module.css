@@ -1,0 +1,42 @@
+.main {
+  padding: 100px 4% 40px;
+  min-height: 60vh;
+}
+
+.title {
+  font-size: clamp(20px, 3vw, 28px);
+  margin-bottom: 24px;
+}
+
+.title span {
+  color: var(--netflix-red);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 8px;
+}
+
+.empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-muted);
+}
+
+.empty i {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 16px;
+  color: #444;
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: 90px 2.5% 32px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+}

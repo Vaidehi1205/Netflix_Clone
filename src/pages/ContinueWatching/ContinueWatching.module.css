@@ -1,0 +1,62 @@
+.main {
+  padding: 100px 4% 40px;
+  min-height: 60vh;
+}
+
+.title {
+  font-size: clamp(24px, 3vw, 32px);
+  margin-bottom: 32px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.progressBar {
+  height: 4px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--netflix-red);
+}
+
+.percent {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.empty {
+  text-align: center;
+  padding: 60px;
+  color: var(--text-muted);
+}
+
+.empty i {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.empty a {
+  color: #54b9c5;
+  margin-top: 12px;
+  display: inline-block;
+}
